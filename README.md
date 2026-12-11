@@ -16,3 +16,5 @@ Win the game: Clear level 7 and you get a fireworks celebration.
 Hazards:
 A motorcycle rider sometimes stops at the truck and takes one of your workers.
 From level 4 up, a bus or car drives by. The bus hides the net while it passes.
+
+copyright 2026 bleachpop pharmacy 
